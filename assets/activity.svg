@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title detail">
+  <title id="title">GitHub activity from Jan 2026 through 2026-12-31</title>
+  <desc id="detail">681 contributions on 139 days. Peak of 30 contributions in a day. 65 public repositories.</desc>
+  <defs>
+    <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#65c6ff"/><stop offset="1" stop-color="#3077cc"/></linearGradient>
+    <linearGradient id="peak" x2="0" y2="1"><stop stop-color="#8ffcd6"/><stop offset="1" stop-color="#22bead"/></linearGradient>
+  </defs>
+  <rect width="1000" height="360" rx="22" fill="#0b192a"/>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <path d="M250 28V92 M500 28V92 M750 28V92 M40 116H960 M40 277H960" stroke="#28425b"/>
+    <g transform="translate(125 0)">
+      <text y="61" font-size="46" font-weight="700" fill="#75f4cc">681</text>
+      <text y="92" font-size="21" fill="#b9cedf">contributions</text>
+    </g>
+    <g transform="translate(375 0)">
+      <text y="61" font-size="46" font-weight="700" fill="#f3f8ff">139</text>
+      <text y="92" font-size="21" fill="#b9cedf">active days</text>
+    </g>
+    <g transform="translate(625 0)">
+      <text y="61" font-size="46" font-weight="700" fill="#f3f8ff">30</text>
+      <text y="92" font-size="21" fill="#b9cedf">best day</text>
+    </g>
+    <g transform="translate(875 0)">
+      <text y="61" font-size="46" font-weight="700" fill="#f3f8ff">65</text>
+      <text y="92" font-size="21" fill="#b9cedf">public repos</text>
+    </g>
+    <g transform="translate(82 0)">
+      <text y="242" font-size="18" font-weight="600" fill="#c6def2">32</text>
+      <rect x="-22" y="252" width="44" height="24" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Jan</text>
+    </g>
+    <g transform="translate(158 0)">
+      <text y="210" font-size="18" font-weight="600" fill="#c6def2">76</text>
+      <rect x="-22" y="220" width="44" height="56" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Feb</text>
+    </g>
+    <g transform="translate(234 0)">
+      <text y="151" font-size="18" font-weight="600" fill="#7df6ce">155</text>
+      <rect x="-22" y="161" width="44" height="115" rx="5" fill="url(#peak)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Mar</text>
+    </g>
+    <g transform="translate(310 0)">
+      <text y="232" font-size="18" font-weight="600" fill="#c6def2">46</text>
+      <rect x="-22" y="242" width="44" height="34" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Apr</text>
+    </g>
+    <g transform="translate(386 0)">
+      <text y="237" font-size="18" font-weight="600" fill="#c6def2">39</text>
+      <rect x="-22" y="247" width="44" height="29" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">May</text>
+    </g>
+    <g transform="translate(462 0)">
+      <text y="256" font-size="18" font-weight="600" fill="#c6def2">14</text>
+      <rect x="-22" y="266" width="44" height="10" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Jun</text>
+    </g>
+    <g transform="translate(538 0)">
+      <text y="239" font-size="18" font-weight="600" fill="#c6def2">36</text>
+      <rect x="-22" y="249" width="44" height="27" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Jul</text>
+    </g>
+    <g transform="translate(614 0)">
+      <text y="210" font-size="18" font-weight="600" fill="#c6def2">76</text>
+      <rect x="-22" y="220" width="44" height="56" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Aug</text>
+    </g>
+    <g transform="translate(690 0)">
+      <text y="219" font-size="18" font-weight="600" fill="#c6def2">63</text>
+      <rect x="-22" y="229" width="44" height="47" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Sep</text>
+    </g>
+    <g transform="translate(766 0)">
+      <text y="245" font-size="18" font-weight="600" fill="#c6def2">28</text>
+      <rect x="-22" y="255" width="44" height="21" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Oct</text>
+    </g>
+    <g transform="translate(842 0)">
+      <text y="218" font-size="18" font-weight="600" fill="#c6def2">65</text>
+      <rect x="-22" y="228" width="44" height="48" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Nov</text>
+    </g>
+    <g transform="translate(918 0)">
+      <text y="228" font-size="18" font-weight="600" fill="#c6def2">51</text>
+      <rect x="-22" y="238" width="44" height="38" rx="5" fill="url(#bar)"/>
+      <text y="305" font-size="18" fill="#b9cedf">Dec</text>
+    </g>
+    <text x="500" y="338" font-size="17" fill="#97b1c6">Monthly contributions · Jan 2026 – 2026-12-31 UTC</text>
+  </g>
+</svg>

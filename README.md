@@ -17,11 +17,11 @@ I build Android apps for warehouse teams and the backend services that keep thei
   <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=postgres,redis,docker,linux,nginx,githubactions,git" width="354" alt="PostgreSQL, Redis, Docker, Linux, Nginx, GitHub Actions, Git"></a>
 </p>
 
-## GitHub activity · 2026
+## GitHub activity
 
-[![680 contributions across 139 active days, with a peak of 30 contributions in one day. 65 public repositories. March was the busiest month with 155 contributions.](./assets/activity-2026.svg)](https://github.com/Aristvodolaz?tab=overview&from=2026-01-01&to=2026-12-31)
+[![Monthly contributions, active days, busiest day and public repository count](./assets/activity.svg)](https://github.com/Aristvodolaz?tab=overview)
 
-<sub>Monthly contributions · Snapshot taken 31 Dec 2026 · [View live activity](https://github.com/Aristvodolaz?tab=overview)</sub>
+<sub>Current month and 11 previous months · [Daily refresh](https://github.com/Aristvodolaz/Aristvodolaz/actions/workflows/activity.yml) · [View calendar](https://github.com/Aristvodolaz?tab=overview)</sub>
 
 ## Featured project · [Inventum WMS](https://github.com/Aristvodolaz/Wh-soft)
 
