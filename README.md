@@ -23,6 +23,12 @@ I build Android apps for warehouse teams and the backend services that keep thei
 
 <sub>Current month and 11 previous months · [Daily refresh](https://github.com/Aristvodolaz/Aristvodolaz/actions/workflows/activity.yml) · [View calendar](https://github.com/Aristvodolaz?tab=overview)</sub>
 
+## Languages
+
+[![Language percentages by code size in my public repositories](./assets/languages.svg)](https://github.com/Aristvodolaz?tab=repositories)
+
+<sub>Share of bytes by language across my public repositories, excluding forks. Includes markup languages. [Updated daily](https://github.com/Aristvodolaz/Aristvodolaz/actions/workflows/activity.yml).</sub>
+
 ## Selected projects
 
 [![Inventum WMS · Warehouse management · Kotlin, Jetpack Compose, NestJS and PostgreSQL](./assets/inventum.svg)](https://github.com/Aristvodolaz/Wh-soft)
