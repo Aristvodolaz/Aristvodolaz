@@ -1,3 +1,4 @@
+import { github } from './github.mjs';
 import { writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -83,18 +84,9 @@ ${bars}
 
 async function update() {
   const now = new Date();
-  const { GITHUB_TOKEN: token, GITHUB_REPOSITORY_OWNER: login } = process.env;
-  if (!token || !login) throw new Error('Missing GitHub token or repository owner');
+  const login = process.env.GITHUB_REPOSITORY_OWNER;
   const variables = { login, from: monthsFor(now)[0].toISOString(), to: now.toISOString() };
-  const response = await fetch('https://api.github.com/graphql', {
-    method: 'POST',
-    headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' },
-    body: JSON.stringify({ query, variables }),
-    signal: AbortSignal.timeout(30000)
-  });
-  if (!response.ok) throw new Error('GitHub API status ' + response.status);
-  const { data, errors } = await response.json();
-  if (errors?.length || !data?.user) throw new Error(errors?.[0]?.message ?? 'Missing user');
+  const data = await github(query, variables);
   const svg = render(summarize(data.user, now));
   await writeFile(new URL('../assets/activity.svg', import.meta.url), svg);
 }

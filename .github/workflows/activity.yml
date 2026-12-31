@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/activity.yml'
-      - 'scripts/activity*.mjs'
+      - 'scripts/*.mjs'
 
 permissions:
   contents: write
@@ -30,16 +30,20 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
-      - run: node --test scripts/activity.test.mjs
+      - run: node --test scripts/*.test.mjs
       - name: Read the public GitHub calendar
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/activity.mjs
-      - name: Publish only the chart
+      - name: Calculate language shares from public repositories
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/languages.mjs
+      - name: Publish only the charts
         run: |
-          git add -- assets/activity.svg
+          git add -- assets/activity.svg assets/languages.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh GitHub activity chart" -- assets/activity.svg
+          git commit -m "Refresh GitHub activity and language charts" -- assets/activity.svg assets/languages.svg
           git push origin HEAD:main
