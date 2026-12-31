@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184" role="img" aria-labelledby="title description">
+  <title id="title">Inventum WMS</title>
+  <desc id="description">WAREHOUSE MANAGEMENT. Kotlin · Jetpack Compose · NestJS · PostgreSQL.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0b192a"/><stop offset="1" stop-color="#113745"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#71f5cb" opacity=".28"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="184" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="184" fill="url(#background)"/>
+    <path d="M518 184 704 0H1000V184Z" fill="url(#grid)"/>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="38" y="41" font-size="17" font-weight="700" letter-spacing="2.1" fill="#71f5cb">WAREHOUSE MANAGEMENT</text>
+      <text x="35" y="105" font-size="54" letter-spacing="-1.7" font-weight="700" fill="#f3f8ff">Inventum WMS</text>
+      <text x="38" y="151" font-size="23" fill="#cfdeef">Kotlin · Jetpack Compose · NestJS · PostgreSQL</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M584 141 740 63 915 150M612 173 771 94 942 178" stroke="#56a4c6" stroke-opacity=".55" fill="none" stroke-dasharray="4 6"/>
+      <g transform="translate(693 92) scale(0.95)" stroke="#6deacd" stroke-width="1.7">
+        <path d="M0 -47 51 -22 0 3 -51 -22Z" fill="#226b75"/>
+        <path d="M-51 -22 0 3V60L-51 35Z" fill="#164b5c"/>
+        <path d="M0 3 51 -22V35L0 60Z" fill="#103348"/>
+        <path d="M-29 -33 22 -8V10L33 5V-13L-18 -38Z" stroke="none" fill="#7ef7d1"/>
+        <g transform="matrix(1 .49 0 1 -42 -3)" fill="#b4fbe6" stroke="none">
+          <rect width="32" height="17" rx="2"/>
+          <path d="M5 4V13M9 4V13M12 4V13M18 4V13M21 4V13M26 4V13" stroke="#104657" stroke-width="2"/>
+        </g>
+      </g>
+      <g transform="translate(849 92) scale(0.95)" stroke="#6deacd" stroke-width="1.7">
+        <path d="M0 -47 51 -22 0 3 -51 -22Z" fill="#226b75"/>
+        <path d="M-51 -22 0 3V60L-51 35Z" fill="#164b5c"/>
+        <path d="M0 3 51 -22V35L0 60Z" fill="#103348"/>
+        <path d="M-29 -33 22 -8V10L33 5V-13L-18 -38Z" stroke="none" fill="#7ef7d1"/>
+        <g transform="matrix(1 .49 0 1 -42 -3)" fill="#b4fbe6" stroke="none">
+          <rect width="32" height="17" rx="2"/>
+          <path d="M5 4V13M9 4V13M12 4V13M18 4V13M21 4V13M26 4V13" stroke="#104657" stroke-width="2"/>
+        </g>
+      </g>
+      <g transform="translate(771 54) scale(0.96)" stroke="#6deacd" stroke-width="1.7">
+        <path d="M0 -47 51 -22 0 3 -51 -22Z" fill="#226b75"/>
+        <path d="M-51 -22 0 3V60L-51 35Z" fill="#164b5c"/>
+        <path d="M0 3 51 -22V35L0 60Z" fill="#103348"/>
+        <path d="M-29 -33 22 -8V10L33 5V-13L-18 -38Z" stroke="none" fill="#7ef7d1"/>
+        <g transform="matrix(1 .49 0 1 -42 -3)" fill="#b4fbe6" stroke="none">
+          <rect width="32" height="17" rx="2"/>
+          <path d="M5 4V13M9 4V13M12 4V13M18 4V13M21 4V13M26 4V13" stroke="#104657" stroke-width="2"/>
+        </g>
+      </g>
+      <g transform="translate(771 117) scale(1.02)" stroke="#6deacd" stroke-width="1.7">
+        <path d="M0 -47 51 -22 0 3 -51 -22Z" fill="#226b75"/>
+        <path d="M-51 -22 0 3V60L-51 35Z" fill="#164b5c"/>
+        <path d="M0 3 51 -22V35L0 60Z" fill="#103348"/>
+        <path d="M-29 -33 22 -8V10L33 5V-13L-18 -38Z" stroke="none" fill="#7ef7d1"/>
+        <g transform="matrix(1 .49 0 1 -42 -3)" fill="#b4fbe6" stroke="none">
+          <rect width="32" height="17" rx="2"/>
+          <path d="M5 4V13M9 4V13M12 4V13M18 4V13M21 4V13M26 4V13" stroke="#104657" stroke-width="2"/>
+        </g>
+      </g>
+      <g stroke="#8ffed6" stroke-width="3.5" fill="none">
+        <path d="M616 68V42H642M616 126V152H642M900 68V42H874M900 126V152H874"/>
+        <path d="M608 106H909" stroke-width="10" opacity=".14"/>
+        <path d="M608 106H909" stroke-width="2"/>
+      </g>
+      <circle cx="949" cy="40" r="20" fill="#0b192a" stroke="#71f5cb" stroke-opacity=".5"/>
+      <path d="M942 47 956 33M943 33H956V46" stroke="#71f5cb" stroke-width="2.6" fill="none"/>
+    </g>
+  </g>
+</svg>

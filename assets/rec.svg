@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184" role="img" aria-labelledby="title description">
+  <title id="title">РЕЧ · REČ</title>
+  <desc id="description">SERBIAN LANGUAGE LEARNING. Jetpack Compose · SwiftUI · NestJS.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0b192a"/><stop offset="1" stop-color="#302650"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#cbb0ff" opacity=".28"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="184" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="184" fill="url(#background)"/>
+    <path d="M518 184 704 0H1000V184Z" fill="url(#grid)"/>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="38" y="41" font-size="17" font-weight="700" letter-spacing="2.1" fill="#cbb0ff">SERBIAN LANGUAGE LEARNING</text>
+      <text x="35" y="105" font-size="54" letter-spacing="-1.7" font-weight="700" fill="#f3f8ff">РЕЧ · REČ</text>
+      <text x="38" y="151" font-size="23" fill="#cfdeef">Jetpack Compose · SwiftUI · NestJS</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g font-family="Segoe UI,Arial,sans-serif" font-weight="700" text-anchor="middle">
+        <path d="M623 24H752Q773 24 773 45V85Q773 105 752 105H673L643 127V105H623Q602 105 602 84V45Q602 24 623 24Z" fill="#473677" stroke="#b899ff" stroke-width="2.5"/>
+        <text x="686" y="78" fill="#f5efff" font-size="44">реч</text>
+        <path d="M759 69H876Q897 69 897 90V129Q897 149 876 149H866V168L836 149H759Q738 149 738 129V90Q738 69 759 69Z" fill="#d2bdff" stroke="#e8daff" stroke-width="2"/>
+        <text x="818" y="124" fill="#281b50" font-size="44">reč</text>
+      </g>
+      <path d="M815 41H867L858 32M867 41 858 50M701 143H663L672 134M663 143 672 152" stroke="#cbb0ff" fill="none" stroke-width="3"/>
+      <circle cx="949" cy="40" r="20" fill="#0b192a" stroke="#cbb0ff" stroke-opacity=".5"/>
+      <path d="M942 47 956 33M943 33H956V46" stroke="#cbb0ff" stroke-width="2.6" fill="none"/>
+    </g>
+  </g>
+</svg>

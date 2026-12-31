@@ -23,25 +23,38 @@ I build Android apps for warehouse teams and the backend services that keep thei
 
 <sub>Current month and 11 previous months · [Daily refresh](https://github.com/Aristvodolaz/Aristvodolaz/actions/workflows/activity.yml) · [View calendar](https://github.com/Aristvodolaz?tab=overview)</sub>
 
-## Featured project · [Inventum WMS](https://github.com/Aristvodolaz/Wh-soft)
+## Selected projects
 
-A warehouse worker confirms a pick. The server updates stock, but the Wi-Fi drops before the handheld gets a response. **How can the device retry without deducting the same item twice?**
+[![Inventum WMS · Warehouse management · Kotlin, Jetpack Compose, NestJS and PostgreSQL](./assets/inventum.svg)](https://github.com/Aristvodolaz/Wh-soft)
 
-In Inventum, the Android app gives each operation an ID when it saves it to a local SQLite queue. Retries reuse that ID. If the server has already applied the operation, the app treats the duplicate response as confirmation and moves on.
+**Inventum** connects Android handhelds to a warehouse management system. Teams use it to reserve stock, replenish picking locations and plan truck loads for multi-stop routes.
 
-The same system helps warehouse teams reserve stock, plan replenishment and decide how to load a truck for a multi-stop route.
+[Android sync engine](https://github.com/Aristvodolaz/Wh-soft/blob/main/android-BluePrint/app/src/main/java/com/wmsplatform/offline/SyncEngine.kt) · [Scanner adapters](https://github.com/Aristvodolaz/Wh-soft/tree/main/android-BluePrint/app/src/main/java/com/wmsplatform/scanner) · [Warehouse algorithms](https://github.com/Aristvodolaz/Wh-soft/blob/main/docs/business-plan/ALGORITHMS.md)
 
-| Explore the code | What to look for |
-| --- | --- |
-| [Android sync engine](https://github.com/Aristvodolaz/Wh-soft/blob/main/android-BluePrint/app/src/main/java/com/wmsplatform/offline/SyncEngine.kt) | How the app handles retries, confirmations and rejected operations |
-| [Scanner adapters](https://github.com/Aristvodolaz/Wh-soft/tree/main/android-BluePrint/app/src/main/java/com/wmsplatform/scanner) | How different handhelds deliver barcode scans to the app |
-| [Warehouse algorithms](https://github.com/Aristvodolaz/Wh-soft/blob/main/docs/business-plan/ALGORITHMS.md) | How the backend forecasts demand, assigns tasks and plans truck loads |
+<details>
+<summary>How does a handheld retry a pick without deducting stock twice?</summary>
 
-## More projects
+A worker confirms a pick. The server updates stock, but Wi-Fi drops before the handheld gets a response. The Android app keeps the operation in a local SQLite queue and retries with the same ID. When the server reports a duplicate, the app treats it as confirmation and removes the operation from the queue.
 
-**[РЕЧ · REČ](https://github.com/Aristvodolaz/serbian_lng)** — A Serbian learning app for Android and iOS. Each lesson pairs Cyrillic and Latin spellings, like **реч** and **reč**, so learners can practice both scripts together. Built with Jetpack Compose, SwiftUI and a shared NestJS API.
+</details>
 
-**[ResourceFlow AI](https://github.com/Aristvodolaz/trip_track)** — A planning prototype for teams of analysts. It assigns tasks and estimates when the team can finish its backlog. The React and NestJS app uses a Python service with OR-Tools for scheduling.
+<br>
+
+[![РЕЧ · REČ · Serbian language learning · Jetpack Compose, SwiftUI and NestJS](./assets/rec.svg)](https://github.com/Aristvodolaz/serbian_lng)
+
+**РЕЧ · REČ** teaches Serbian in both alphabets. Each lesson pairs words like **реч** and **reč** so learners can read Cyrillic and Latin side by side on Android and iOS.
+
+[Android app](https://github.com/Aristvodolaz/serbian_lng/tree/main/android) · [iOS app](https://github.com/Aristvodolaz/serbian_lng/tree/main/ios) · [Shared API](https://github.com/Aristvodolaz/serbian_lng/tree/main/backend)
+
+<br>
+
+[![ResourceFlow AI · Team planning prototype · React, NestJS, Python and OR-Tools](./assets/resourceflow.svg)](https://github.com/Aristvodolaz/trip_track)
+
+**ResourceFlow AI** is a scheduling prototype for teams of analysts. Its Python service uses OR-Tools to assign work and estimate when the team can finish its backlog.
+
+[Web app](https://github.com/Aristvodolaz/trip_track/tree/main/apps/web) · [API](https://github.com/Aristvodolaz/trip_track/tree/main/apps/api) · [Scheduling engine](https://github.com/Aristvodolaz/trip_track/tree/main/services/optimization)
+
+---
 
 <details>
 <summary><strong>Full engineering toolkit</strong></summary>

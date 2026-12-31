@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184" role="img" aria-labelledby="title description">
+  <title id="title">ResourceFlow AI</title>
+  <desc id="description">TEAM PLANNING · PROTOTYPE. React · NestJS · Python · OR-Tools.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3">
+      <stop stop-color="#0b192a"/><stop offset="1" stop-color="#34283a"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffbf89" opacity=".28"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="184" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="184" fill="url(#background)"/>
+    <path d="M518 184 704 0H1000V184Z" fill="url(#grid)"/>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="38" y="41" font-size="17" font-weight="700" letter-spacing="2.1" fill="#ffbf89">TEAM PLANNING · PROTOTYPE</text>
+      <text x="35" y="105" font-size="54" letter-spacing="-1.7" font-weight="700" fill="#f3f8ff">ResourceFlow AI</text>
+      <text x="38" y="151" font-size="23" fill="#cfdeef">React · NestJS · Python · OR-Tools</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <rect x="602" y="24" width="299" height="136" rx="16" stroke="#966b68" stroke-width="1.5" fill="#1b2136"/>
+      <path d="M636 51H874M636 92H874M636 133H874" fill="none" stroke="#484459" stroke-width="2"/>
+      <path d="M666 26V158M726 26V158M786 26V158M846 26V158" fill="none" stroke="#685259" stroke-dasharray="3 7"/>
+      <g fill="#ffc089"><circle cx="620" cy="51" r="4"/><circle cx="620" cy="92" r="4"/><circle cx="620" cy="133" r="4"/></g>
+      <path d="M696 51H713V92H736M789 92H807V133H836" stroke="#ffd19e" stroke-width="2" fill="none"/>
+      <rect x="636" y="41" width="65" height="20" rx="6" fill="#fdaf76"/>
+      <rect x="723" y="82" width="73" height="20" rx="6" fill="#9fafff"/>
+      <rect x="819" y="123" width="61" height="20" rx="6" fill="#ffca92"/>
+      <path d="m841 133 5 5 10 -11" stroke="#3b2a34" stroke-width="3" fill="none"/>
+      <circle cx="949" cy="40" r="20" fill="#0b192a" stroke="#ffbf89" stroke-opacity=".5"/>
+      <path d="M942 47 956 33M943 33H956V46" stroke="#ffbf89" stroke-width="2.6" fill="none"/>
+    </g>
+  </g>
+</svg>
