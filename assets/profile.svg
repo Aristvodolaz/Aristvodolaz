@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="name description">
+  <title id="name">Arina Prokopenko</title>
+  <desc id="description">Android engineer. Offline sync, real-time communication and AR/XR.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".2">
+      <stop stop-color="#081322"/><stop offset="1" stop-color="#10263b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#1acdbd" stop-opacity=".24"/><stop offset="1" stop-color="#1690bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x2=".95" y2=".9">
+      <stop stop-color="#105773"/><stop offset=".5" stop-color="#0c3f56"/><stop offset="1" stop-color="#112d48"/>
+    </linearGradient>
+    <linearGradient id="rim"><stop stop-color="#66ffce"/><stop offset="1" stop-color="#58beff"/></linearGradient>
+    <pattern id="grid" width="52" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0 52 28M52 0 0 28" stroke="#73bcd0" stroke-opacity=".13" stroke-width=".8"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1000" height="244" rx="22"/></clipPath>
+    <path id="layer" d="M-111 -1 -13 -50 Q0 -57 13 -50 L111 -1 Q124 6 111 13 L13 62 Q0 69 -13 62 L-111 13 Q-124 6 -111 -1Z"/>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1000" height="244" fill="url(#bg)"/>
+    <path d="M468 244 934 0H1000V244Z" fill="url(#grid)"/>
+    <ellipse cx="817" cy="122" rx="240" ry="220" fill="url(#glow)"/>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <g transform="translate(49 47)" fill="#67f3ca">
+        <circle r="9" fill-opacity=".12"/><circle r="4"/>
+        <text x="20" y="6" font-weight="700" font-size="17" letter-spacing="3.1">ANDROID ENGINEER</text>
+      </g>
+      <text x="39" y="133" font-size="64" font-weight="700" letter-spacing="-2.5" fill="#f3f8ff">Arina Prokopenko</text>
+      <text x="44" y="188" font-size="24" fill="#c6d9e8">Offline sync<tspan dx="13" fill="#61ead1">/</tspan><tspan dx="13">Real-time communication</tspan><tspan dx="13" fill="#61ead1">/</tspan><tspan dx="13">AR/XR</tspan></text>
+    </g>
+    <g transform="translate(817 84)" stroke-linejoin="round" stroke-linecap="round">
+      <g fill="none" stroke="#52decb" stroke-width="1.5">
+        <path d="M-78 85 -143 118H-204L-294 163M94 61 153 91H205M-72 27 -128 -1H-185L-246 -32M74 14 144 -21H203" opacity=".75"/>
+        <path d="M-98 59 -147 84H-192L-233 105M100 37 147 61H188" stroke="#619ed9"/>
+      </g>
+      <g fill="#72f5cc"><circle cx="-204" cy="118" r="4"/><circle cx="-185" cy="-1" r="4"/><circle cx="144" cy="-21" r="4"/><circle cx="153" cy="91" r="4"/></g>
+      <g fill="#77c2ff"><circle cx="-233" cy="105" r="3.5"/><circle cx="147" cy="61" r="3.5"/></g>
+      <g stroke-width="2">
+        <use xlink:href="#layer" y="59" stroke="#458ab5" fill="#0c223c"/>
+        <use xlink:href="#layer" y="50" stroke="#5d9cd6" fill="#153d60"/>
+        <use xlink:href="#layer" y="29" stroke="#45dec8" fill="#0a2638"/>
+        <use xlink:href="#layer" y="22" stroke="#52e9cd" fill="#156273"/>
+        <use xlink:href="#layer" y="0" stroke="#7eeed8" fill="#0d3d4d"/>
+        <use xlink:href="#layer" y="-8" stroke="url(#rim)" fill="url(#screen)"/>
+      </g>
+      <g transform="translate(0 -3) matrix(.91 .455 -.91 .455 0 0)" fill="#7af6cc">
+        <path d="M-47 20a47 47 0 0 1 94 0Z"/>
+        <path d="M-27 -14 -38 -34M27 -14 38 -34" stroke="#7af6cc" stroke-width="5"/>
+        <g fill="#113b52"><circle cx="-23" cy="1" r="4.5"/><circle cx="23" cy="1" r="4.5"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
