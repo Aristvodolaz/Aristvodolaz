@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="264" viewBox="0 0 1000 264" role="img" aria-labelledby="title detail">
+  <title id="title">Languages by code size</title>
+  <desc id="detail">Python 40.4%, HTML 11.2%, TypeScript 10.8%, Kotlin 7.6%, JavaScript 7.1%, QML 6.7%, TeX 5.0%, Other 11.2%</desc>
+  <rect width="1000" height="264" rx="22" fill="#0b192a"/>
+  <g transform="translate(137 132) rotate(-90)" fill="none" stroke-width="24">
+    <circle r="87" stroke="#6bf0c4" stroke-dasharray="220.84139717674807 546.637121724624" stroke-dashoffset="0"/>
+    <circle r="87" stroke="#66baff" stroke-dasharray="61.22335763315788 546.637121724624" stroke-dashoffset="-220.84139717674807"/>
+    <circle r="87" stroke="#c0a3ff" stroke-dasharray="59.03680914625939 546.637121724624" stroke-dashoffset="-282.06475480990593"/>
+    <circle r="87" stroke="#ffb580" stroke-dasharray="41.54442125107142 546.637121724624" stroke-dashoffset="-341.1015639561653"/>
+    <circle r="87" stroke="#ff86ab" stroke-dasharray="38.8112356424483 546.637121724624" stroke-dashoffset="-382.6459852072367"/>
+    <circle r="87" stroke="#f5d875" stroke-dasharray="36.62468715554981 546.637121724624" stroke-dashoffset="-421.45722084968503"/>
+    <circle r="87" stroke="#78dbe6" stroke-dasharray="27.3318560862312 546.637121724624" stroke-dashoffset="-458.0819080052348"/>
+    <circle r="87" stroke="#90a3be" stroke-dasharray="61.22335763315788 546.637121724624" stroke-dashoffset="-485.413764091466"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g text-anchor="middle">
+      <text x="137" y="137" font-size="49" font-weight="700" fill="#f3f8ff">27</text>
+      <text x="137" y="164" font-size="19" fill="#b9cedf">languages</text>
+    </g>
+    <path d="M265 38V226" stroke="#28425b"/>
+    <g transform="translate(299 52)">
+      <circle r="7" fill="#6bf0c4"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">Python</text>
+      <text x="306" y="7" fill="#6bf0c4" font-size="22" font-weight="700" text-anchor="end">40.4%</text>
+    </g>
+    <g transform="translate(299 105)">
+      <circle r="7" fill="#66baff"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">HTML</text>
+      <text x="306" y="7" fill="#66baff" font-size="22" font-weight="700" text-anchor="end">11.2%</text>
+    </g>
+    <g transform="translate(299 158)">
+      <circle r="7" fill="#c0a3ff"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">TypeScript</text>
+      <text x="306" y="7" fill="#c0a3ff" font-size="22" font-weight="700" text-anchor="end">10.8%</text>
+    </g>
+    <g transform="translate(299 211)">
+      <circle r="7" fill="#ffb580"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">Kotlin</text>
+      <text x="306" y="7" fill="#ffb580" font-size="22" font-weight="700" text-anchor="end">7.6%</text>
+    </g>
+    <g transform="translate(646 52)">
+      <circle r="7" fill="#ff86ab"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">JavaScript</text>
+      <text x="306" y="7" fill="#ff86ab" font-size="22" font-weight="700" text-anchor="end">7.1%</text>
+    </g>
+    <g transform="translate(646 105)">
+      <circle r="7" fill="#f5d875"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">QML</text>
+      <text x="306" y="7" fill="#f5d875" font-size="22" font-weight="700" text-anchor="end">6.7%</text>
+    </g>
+    <g transform="translate(646 158)">
+      <circle r="7" fill="#78dbe6"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">TeX</text>
+      <text x="306" y="7" fill="#78dbe6" font-size="22" font-weight="700" text-anchor="end">5.0%</text>
+    </g>
+    <g transform="translate(646 211)">
+      <circle r="7" fill="#90a3be"/>
+      <text x="20" y="7" fill="#e1edfa" font-size="21">Other</text>
+      <text x="306" y="7" fill="#90a3be" font-size="22" font-weight="700" text-anchor="end">11.2%</text>
+    </g>
+  </g>
+</svg>
