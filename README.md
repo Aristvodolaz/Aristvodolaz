@@ -1,91 +1,39 @@
-<div align="center">
+# Arina Prokopenko
 
-# ARINA PROKOPENKO
+**Android Engineer · Offline sync · Real-time communication · AR/XR**
 
-**Android Engineer · Systems · AR/XR**
+I build Android apps for warehouse teams and the backend services that keep their devices in sync. I also work on WebRTC audio and video calls and OpenXR interfaces for smart glasses.
 
-Building reliable software for the real world.
-
-`Kotlin` · `Android` · `WebRTC` · `OpenXR` · `Node.js`
-
-<br>
+**4+ years in software engineering** · **500K+ users across shipped products**
 
 [Email](mailto:kap.moral22@gmail.com) · [LinkedIn](https://ru.linkedin.com/in/arina-prokopenko-99895a300)
 
-</div>
+## Featured project · [Inventum WMS](https://github.com/Aristvodolaz/Wh-soft)
 
----
+A warehouse worker confirms a pick. The server updates stock, but the Wi-Fi drops before the handheld gets a response. **How can the device retry without deducting the same item twice?**
 
-### About
+In Inventum, the Android app gives each operation an ID when it saves it to a local SQLite queue. Retries reuse that ID. If the server has already applied the operation, the app treats the duplicate response as confirmation and moves on.
 
-Android engineer working at the intersection of **mobile, backend and real-world systems**.
+The same system helps warehouse teams reserve stock, plan replenishment and decide how to load a truck for a multi-stop route.
 
-I design and build products end-to-end — from architecture and mobile clients to APIs, infrastructure and production.
+| Explore the code | What to look for |
+| --- | --- |
+| [Android sync engine](https://github.com/Aristvodolaz/Wh-soft/blob/main/android-BluePrint/app/src/main/java/com/wmsplatform/offline/SyncEngine.kt) | How the app handles retries, confirmations and rejected operations |
+| [Scanner adapters](https://github.com/Aristvodolaz/Wh-soft/tree/main/android-BluePrint/app/src/main/java/com/wmsplatform/scanner) | How different handhelds deliver barcode scans to the app |
+| [Warehouse algorithms](https://github.com/Aristvodolaz/Wh-soft/blob/main/docs/business-plan/ALGORITHMS.md) | How the backend forecasts demand, assigns tasks and plans truck loads |
 
-```text
-Android      ████████████████████
-Backend      ███████████████░░░░░
-Systems      ████████████████░░░░
-AR / XR      ████████████░░░░░░░░
-```
+## More projects
 
-**4+ years** in software engineering · **500K+ users** across shipped products
+**[РЕЧ · REČ](https://github.com/Aristvodolaz/serbian_lng)** — A Serbian learning app for Android and iOS. Each lesson pairs Cyrillic and Latin spellings, like **реч** and **reč**, so learners can practice both scripts together. Built with Jetpack Compose, SwiftUI and a shared NestJS API.
 
----
+**[ResourceFlow AI](https://github.com/Aristvodolaz/trip_track)** — A planning prototype for teams of analysts. It assigns tasks and estimates when the team can finish its backlog. The React and NestJS app uses a Python service with OR-Tools for scheduling.
 
-### Focus
+## Engineering toolkit
 
-```text
-01  Android
-    Kotlin · Compose · Coroutines · Flow
-    Clean Architecture · MVVM / MVI
-
-02  Real-time
-    WebRTC · WebSockets · low-latency systems
-
-03  AR / XR
-    OpenXR · smart glasses · spatial interfaces
-
-04  Backend
-    Node.js · TypeScript · PostgreSQL · Redis
-
-05  Infrastructure
-    Docker · Nginx · Linux · CI/CD
-```
-
----
-
-### Selected Work
-
-**WMS Platform**  
-Warehouse management system with Android handheld clients, real-time inventory, predictive replenishment, dynamic slotting and optimization.
-
-**AR / XR Systems**  
-Spatial interfaces and interaction systems for smart glasses using OpenXR and real-time data pipelines.
-
-**Real-time Communication**  
-WebRTC architectures for video, audio and data communication between mobile clients and distributed services.
-
----
-
-### Stack
-
-```text
-Mobile          Kotlin · Android · Jetpack Compose
-Architecture    Clean Architecture · MVVM · MVI
-Realtime        WebRTC · WebSockets
-XR              OpenXR
-Backend         Node.js · TypeScript · Python
-Data            PostgreSQL · MS SQL · Redis
-Infrastructure  Docker · Nginx · Linux · CI/CD
-```
-
----
-
-<div align="center">
-
-**Build systems. Ship them. Keep them alive.**
-
-<sub>Android · Systems Architecture · AR/XR · Backend</sub>
-
-</div>
+| Area | Tools and techniques |
+| --- | --- |
+| Android | Kotlin, Jetpack Compose, Coroutines, Flow, WorkManager, SQLite |
+| Real-time communication | WebRTC for audio, video and data channels, WebSockets for live updates |
+| AR/XR | OpenXR, spatial interfaces for smart glasses |
+| Backend | TypeScript, Node.js, NestJS, Python, PostgreSQL, SQL Server, Redis |
+| Infrastructure | Docker, Linux, Nginx, GitHub Actions |
